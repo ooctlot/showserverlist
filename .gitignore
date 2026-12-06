@@ -1,5 +1,6 @@
 # Gradle / build output
 .gradle/
+.stonecutter/
 build/
 out/
 
@@ -9,6 +10,3 @@ run/
 # IDE
 .idea/
 *.iml
-
-# Claude Code
-.claude/
